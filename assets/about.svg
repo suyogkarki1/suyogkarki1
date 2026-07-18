@@ -1,0 +1,46 @@
+<svg width="700" height="380" viewBox="0 0 700 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="card"><rect width="700" height="380" rx="20"/></clipPath>
+    <radialGradient id="redWash" cx="30%" cy="70%" r="80%">
+      <stop offset="0%" stop-color="#E0233C" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#7A1024" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#07090C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="redWash2" cx="85%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#FF3B57" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#07090C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="700" height="380" fill="#07090C"/>
+    <rect width="700" height="380" fill="url(#redWash)">
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <rect width="700" height="380" fill="url(#redWash2)"/>
+
+    <!-- wireframe waves -->
+    <g stroke="#E0233C" stroke-opacity="0.18" stroke-width="1" fill="none">
+      <path d="M-20 300 C 120 250, 240 340, 380 290 S 640 250, 720 300"/>
+      <path d="M-20 320 C 120 270, 240 360, 380 310 S 640 270, 720 320"/>
+      <path d="M-20 340 C 120 290, 240 380, 380 330 S 640 290, 720 340"/>
+    </g>
+
+    <text x="44" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="8" fill="#8B6B70">ABOUT</text>
+
+    <text x="44" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#F2F5F7">Turning raw data</text>
+    <text x="44" y="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#F2F5F7">into decisions.</text>
+
+    <text x="44" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#A8B0B8">Data science undergrad &#8212; cleaning, exploring and</text>
+    <text x="44" y="264" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#A8B0B8">modelling real-world datasets with Python.</text>
+
+    <g font-family="Consolas, Menlo, monospace" font-size="15">
+      <text x="44" y="326" fill="#E0556B">&gt; open to collaborations</text>
+      <rect x="262" y="313" width="9" height="16" fill="#E0556B">
+        <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <rect x="0.5" y="0.5" width="699" height="379" rx="20" fill="none" stroke="#241318"/>
+  </g>
+</svg>

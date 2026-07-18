@@ -1,0 +1,68 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="card"><rect width="1200" height="420" rx="24"/></clipPath>
+    <radialGradient id="glowYellow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D8FF3E" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D8FF3E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3E7BFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#3E7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#E9F5C8"/>
+      <stop offset="100%" stop-color="#D8FF3E"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D8FF3E" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D8FF3E" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#D8FF3E" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="420" fill="#07090C"/>
+
+    <!-- faint grid -->
+    <g stroke="#141A21" stroke-width="1">
+      <path d="M0 105H1200"/><path d="M0 210H1200"/><path d="M0 315H1200"/>
+      <path d="M200 0V420"/><path d="M400 0V420"/><path d="M600 0V420"/><path d="M800 0V420"/><path d="M1000 0V420"/>
+    </g>
+
+    <!-- drifting glows -->
+    <circle cx="220" cy="80" r="260" fill="url(#glowYellow)">
+      <animate attributeName="cx" values="220;320;220" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="360" r="300" fill="url(#glowBlue)">
+      <animate attributeName="cy" values="360;280;360" dur="11s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- name -->
+    <text x="600" y="185" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="-1" fill="url(#nameGrad)">Suyog Karki</text>
+
+    <!-- divider -->
+    <rect x="420" y="218" width="360" height="2" fill="url(#line)"/>
+
+    <!-- tagline -->
+    <text x="600" y="262" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="12" fill="#9BA8B4">DATA&#160;&#160;&#183;&#160;&#160;ANALYZE&#160;&#160;&#183;&#160;&#160;INSIGHT<animate attributeName="opacity" values="0.75;1;0.75" dur="4s" repeatCount="indefinite"/></text>
+
+    <!-- pills -->
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+      <rect x="392" y="300" width="132" height="36" rx="18" fill="#0E1319" stroke="#232C36"/>
+      <text x="458" y="323" text-anchor="middle" fill="#C4CFD9">data analysis</text>
+
+      <rect x="536" y="300" width="158" height="36" rx="18" fill="#0E1319" stroke="#232C36"/>
+      <text x="615" y="323" text-anchor="middle" fill="#C4CFD9">machine learning</text>
+
+      <rect x="706" y="300" width="102" height="36" rx="18" fill="#131A0D" stroke="#3E4A1E"/>
+      <text x="757" y="323" text-anchor="middle" fill="#D8FF3E">python</text>
+    </g>
+
+    <!-- corner label like a terminal path -->
+    <text x="36" y="42" font-family="Consolas, Menlo, monospace" font-size="14" fill="#5A6672">suyogkarki1 / README.md</text>
+    <text x="1164" y="42" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="14" fill="#5A6672">v2.0</text>
+
+    <rect x="0.5" y="0.5" width="1199" height="419" rx="24" fill="none" stroke="#1E252D"/>
+  </g>
+</svg>
