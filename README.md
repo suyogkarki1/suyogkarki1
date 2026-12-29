@@ -46,6 +46,7 @@
 <p align="center"><sub><b>ALSO ON MY GITHUB</b></sub></p>
 
 <p align="center">
+  <a href="https://github.com/suyogkarki1/RAG"><img src="assets/project-rag.svg" alt="RAG Playbook LangChain &amp; LangGraph" width="420"/></a>
   <a href="https://chinisugar.streamlit.app/"><img src="assets/project-chini.svg" alt="Chini Diabetes Risk Predictor" width="420"/></a>
   <a href="https://github.com/suyogkarki1/football_qa"><img src="assets/project-footballqa.svg" alt="Football QA Trivia Answering Model" width="420"/></a>
   <a href="https://github.com/suyogkarki1/water-study-reminder"><img src="assets/project-reminder.svg" alt="Water, Study &amp; GitHub Reminder" width="420"/></a>
