@@ -75,14 +75,14 @@
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=suyogkarki1&show_icons=true&hide_border=true&bg_color=07090C&title_color=D8FF3E&icon_color=D8FF3E&text_color=C4CFD9&ring_color=D8FF3E" alt="GitHub stats" width="420"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=suyogkarki1&hide_border=true&background=07090C&ring=D8FF3E&fire=D8FF3E&currStreakLabel=D8FF3E&sideLabels=C4CFD9&currStreakNum=F2F5F7&sideNums=F2F5F7&dates=6F7A85" alt="GitHub streak" width="420"/>
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/pipeline-mobile.svg">
+    <img src="assets/pipeline.svg" alt="How I build: data, clean, features, model, evaluate, deploy" width="100%"/>
+  </picture>
 </p>
 
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=suyogkarki1&color=D8FF3E&style=flat-square&label=profile+views" alt="Profile views"/>
-  <br/><br/>
   <sub><code>data in → insight out</code></sub>
 </div>
