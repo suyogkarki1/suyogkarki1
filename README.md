@@ -51,6 +51,7 @@
   <a href="https://github.com/suyogkarki1/football_qa"><img src="assets/project-footballqa.svg" alt="Football QA Trivia Answering Model" width="420"/></a>
   <a href="https://github.com/suyogkarki1/water-study-reminder"><img src="assets/project-reminder.svg" alt="Water, Study &amp; GitHub Reminder" width="420"/></a>
   <a href="https://github.com/suyogkarki1/qr-code-authentication"><img src="assets/project-qr.svg" alt="QR Code Validator with Finite Automata" width="420"/></a>
+  <img src="assets/project-localstage.svg" alt="Local Stage Artist Booking Platform" width="420"/>
 </p>
 
 <br/>
