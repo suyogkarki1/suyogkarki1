@@ -11,8 +11,8 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.alt{display:none}}
 .shine{animation:shine 5s 0.25s ease-in-out infinite}@keyframes shine{0%{transform:translateX(0)}35%,100%{transform:translateX(220px)}}</style>
 <defs><clipPath id="c"><rect width="140" height="44" rx="22"/></clipPath><linearGradient id="s"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
-<rect x="0.5" y="0.5" width="139" height="43" rx="21.5" fill="#0B1420" stroke="#1E3A55"/>
-  <circle class="pulse" style="animation-delay:-0.4s" cx="26" cy="22" r="4" fill="#4EA6FF"/>
-  <text x="42" y="27" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#4EA6FF">LinkedIn</text>
+<rect x="0.5" y="0.5" width="139" height="43" rx="21.5" fill="#17163A" stroke="#3B3576"/>
+  <circle class="pulse" style="animation-delay:-0.4s" cx="26" cy="22" r="4" fill="#8B7CFF"/>
+  <text x="42" y="27" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#8B7CFF">LinkedIn</text>
 <g clip-path="url(#c)"><rect class="shine" x="-60" width="50" height="44" fill="url(#s)"/></g>
 </svg>

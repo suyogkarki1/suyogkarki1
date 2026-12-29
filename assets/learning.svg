@@ -10,13 +10,13 @@
 @keyframes float{50%{transform:translateY(-12px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.alt{display:none}}
 .sweep{animation:sweep 4s linear infinite}@keyframes sweep{to{transform:translateX(1600px)}}.lock{transform-origin:center;transform-box:fill-box;animation:lock 2.4s ease-in-out infinite}@keyframes lock{50%{transform:scale(.82)}}</style>
-<defs><clipPath id="c"><rect width="1200" height="110" rx="18"/></clipPath><linearGradient id="sw"><stop offset="0" stop-color="#D8FF3E" stop-opacity="0"/><stop offset=".5" stop-color="#D8FF3E" stop-opacity=".12"/><stop offset="1" stop-color="#D8FF3E" stop-opacity="0"/></linearGradient></defs>
-<g clip-path="url(#c)" font-family="Segoe UI, Helvetica, Arial, sans-serif"><rect width="1200" height="110" fill="#07090C"/>
+<defs><clipPath id="c"><rect width="1200" height="110" rx="18"/></clipPath><linearGradient id="sw"><stop offset="0" stop-color="#38E1D6" stop-opacity="0"/><stop offset=".5" stop-color="#38E1D6" stop-opacity=".12"/><stop offset="1" stop-color="#38E1D6" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#c)" font-family="Segoe UI, Helvetica, Arial, sans-serif"><rect width="1200" height="110" fill="#0B1020"/>
 <rect class="sweep" x="-400" width="400" height="110" fill="url(#sw)"/>
-<circle class="pulse" cx="40" cy="55.0" r="5" fill="#D8FF3E"/>
-<g class="up" style="animation-delay:0.1s"><text x="70" y="40" font-size="12" font-weight="700" fill="#6F7A85" text-anchor="start" letter-spacing="6">ALWAYS LEARNING</text><text x="70" y="76" font-size="21" font-weight="700" fill="#F2F5F7" text-anchor="start" >Fine-tuning · AI Agents</text></g>
-<g class="lock" stroke="#D8FF3E" stroke-width="2"><path d="M950 40v-16h16M1014 24h16v16M1030 70v16h-16M966 86h-16v-16"/>
-<circle class="pulse" cx="990" cy="55" r="6" fill="#D8FF3E"/></g>
-<text x="1160" y="61" font-size="14" font-weight="400" fill="#D8FF3E" text-anchor="end" font-family="Consolas, Menlo, monospace" class="pulse">in progress…</text>
-<rect x=".5" y=".5" width="1199" height="109" rx="18" stroke="#1E252D"/></g>
+<circle class="pulse" cx="40" cy="55.0" r="5" fill="#38E1D6"/>
+<g class="up" style="animation-delay:0.1s"><text x="70" y="40" font-size="12" font-weight="700" fill="#7682A0" text-anchor="start" letter-spacing="6">ALWAYS LEARNING</text><text x="70" y="76" font-size="21" font-weight="700" fill="#F2F5FB" text-anchor="start" >Fine-tuning · AI Agents</text></g>
+<g class="lock" stroke="#38E1D6" stroke-width="2"><path d="M950 40v-16h16M1014 24h16v16M1030 70v16h-16M966 86h-16v-16"/>
+<circle class="pulse" cx="990" cy="55" r="6" fill="#38E1D6"/></g>
+<text x="1160" y="61" font-size="14" font-weight="400" fill="#38E1D6" text-anchor="end" font-family="Consolas, Menlo, monospace" class="pulse">in progress…</text>
+<rect x=".5" y=".5" width="1199" height="109" rx="18" stroke="#222C47"/></g>
 </svg>
