@@ -1,27 +1,22 @@
 <svg width="1200" height="110" viewBox="0 0 1200 110" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <clipPath id="card"><rect width="1200" height="110" rx="18"/></clipPath>
-    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D8FF3E" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#D8FF3E" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#D8FF3E" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <g clip-path="url(#card)">
-    <rect width="1200" height="110" fill="#07090C"/>
-    <rect x="-400" width="400" height="110" fill="url(#sweep)">
-      <animate attributeName="x" values="-400;1200" dur="5s" repeatCount="indefinite"/>
-    </rect>
-
-    <circle cx="64" cy="55" r="5" fill="#D8FF3E">
-      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
-    </circle>
-
-    <text x="92" y="47" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="6" fill="#6F7A85">ALWAYS LEARNING</text>
-    <text x="92" y="76" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F2F5F7">Object Detection &#8212; OpenCV &#183; YOLO &#183; OCR</text>
-
-    <text x="1140" y="66" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="14" fill="#D8FF3E">in&#160;progress&#8230;</text>
-
-    <rect x="0.5" y="0.5" width="1199" height="109" rx="18" fill="none" stroke="#1E252D"/>
-  </g>
+<style>
+.up{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.float{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.alt{display:none}}
+.sweep{animation:sweep 4s linear infinite}@keyframes sweep{to{transform:translateX(1600px)}}.lock{transform-origin:center;transform-box:fill-box;animation:lock 2.4s ease-in-out infinite}@keyframes lock{50%{transform:scale(.82)}}</style>
+<defs><clipPath id="c"><rect width="1200" height="110" rx="18"/></clipPath><linearGradient id="sw"><stop offset="0" stop-color="#D8FF3E" stop-opacity="0"/><stop offset=".5" stop-color="#D8FF3E" stop-opacity=".12"/><stop offset="1" stop-color="#D8FF3E" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#c)" font-family="Segoe UI, Helvetica, Arial, sans-serif"><rect width="1200" height="110" fill="#07090C"/>
+<rect class="sweep" x="-400" width="400" height="110" fill="url(#sw)"/>
+<circle class="pulse" cx="40" cy="55.0" r="5" fill="#D8FF3E"/>
+<g class="up" style="animation-delay:0.1s"><text x="70" y="40" font-size="12" font-weight="700" fill="#6F7A85" text-anchor="start" letter-spacing="6">ALWAYS LEARNING</text><text x="70" y="76" font-size="21" font-weight="700" fill="#F2F5F7" text-anchor="start" >Object Detection — OpenCV · YOLO · OCR</text></g>
+<g class="lock" stroke="#D8FF3E" stroke-width="2"><path d="M950 40v-16h16M1014 24h16v16M1030 70v16h-16M966 86h-16v-16"/>
+<circle class="pulse" cx="990" cy="55" r="6" fill="#D8FF3E"/></g>
+<text x="1160" y="61" font-size="14" font-weight="400" fill="#D8FF3E" text-anchor="end" font-family="Consolas, Menlo, monospace" class="pulse">in progress…</text>
+<rect x=".5" y=".5" width="1199" height="109" rx="18" stroke="#1E252D"/></g>
 </svg>

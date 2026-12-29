@@ -1,68 +1,37 @@
 <svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <clipPath id="card"><rect width="1200" height="420" rx="24"/></clipPath>
-    <radialGradient id="glowYellow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#D8FF3E" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#D8FF3E" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#3E7BFF" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#3E7BFF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="70%" stop-color="#E9F5C8"/>
-      <stop offset="100%" stop-color="#D8FF3E"/>
-    </linearGradient>
-    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D8FF3E" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#D8FF3E" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#D8FF3E" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
+<style>
+.up{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.float{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.alt{display:none}}
 
-  <g clip-path="url(#card)">
-    <rect width="1200" height="420" fill="#07090C"/>
-
-    <!-- faint grid -->
-    <g stroke="#141A21" stroke-width="1">
-      <path d="M0 105H1200"/><path d="M0 210H1200"/><path d="M0 315H1200"/>
-      <path d="M200 0V420"/><path d="M400 0V420"/><path d="M600 0V420"/><path d="M800 0V420"/><path d="M1000 0V420"/>
-    </g>
-
-    <!-- drifting glows -->
-    <circle cx="220" cy="80" r="260" fill="url(#glowYellow)">
-      <animate attributeName="cx" values="220;320;220" dur="9s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="980" cy="360" r="300" fill="url(#glowBlue)">
-      <animate attributeName="cy" values="360;280;360" dur="11s" repeatCount="indefinite"/>
-    </circle>
-
-    <!-- name -->
-    <text x="600" y="185" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="-1" fill="url(#nameGrad)">Suyog Karki</text>
-
-    <!-- divider -->
-    <rect x="420" y="218" width="360" height="2" fill="url(#line)"/>
-
-    <!-- tagline -->
-    <text x="600" y="262" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="12" fill="#9BA8B4">DATA&#160;&#160;&#183;&#160;&#160;ANALYZE&#160;&#160;&#183;&#160;&#160;INSIGHT<animate attributeName="opacity" values="0.75;1;0.75" dur="4s" repeatCount="indefinite"/></text>
-
-    <!-- pills -->
-    <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
-      <rect x="392" y="300" width="132" height="36" rx="18" fill="#0E1319" stroke="#232C36"/>
-      <text x="458" y="323" text-anchor="middle" fill="#C4CFD9">data analysis</text>
-
-      <rect x="536" y="300" width="158" height="36" rx="18" fill="#0E1319" stroke="#232C36"/>
-      <text x="615" y="323" text-anchor="middle" fill="#C4CFD9">machine learning</text>
-
-      <rect x="706" y="300" width="102" height="36" rx="18" fill="#131A0D" stroke="#3E4A1E"/>
-      <text x="757" y="323" text-anchor="middle" fill="#D8FF3E">python</text>
-    </g>
-
-    <!-- corner label like a terminal path -->
-    <text x="36" y="42" font-family="Consolas, Menlo, monospace" font-size="14" fill="#5A6672">suyogkarki1 / README.md</text>
-    <text x="1164" y="42" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="14" fill="#5A6672">v2.0</text>
-
-    <rect x="0.5" y="0.5" width="1199" height="419" rx="24" fill="none" stroke="#1E252D"/>
-  </g>
+.role{opacity:0;animation:role 9s infinite}
+@keyframes role{0%{opacity:0;transform:translateY(10px)}5%,30%{opacity:1;transform:none}35%,100%{opacity:0;transform:translateY(-10px)}}
+.drift{animation:drift 12s ease-in-out infinite}
+@keyframes drift{50%{transform:translate(70px,-30px)}}
+.grow{transform-origin:center;transform-box:fill-box;animation:grow 1.2s .3s ease-out both}
+@keyframes grow{from{transform:scaleX(0)}}
+.draw{stroke-dasharray:1;animation:draw 7s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:1}60%,85%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@media (prefers-reduced-motion:reduce){.role{opacity:1}}
+</style>
+<defs><clipPath id="c"><rect width="1200" height="420" rx="24"/></clipPath><radialGradient id="gy"><stop offset="0" stop-color="#D8FF3E" stop-opacity="0.24"/><stop offset="1" stop-color="#D8FF3E" stop-opacity="0"/></radialGradient><radialGradient id="gb"><stop offset="0" stop-color="#3E7BFF" stop-opacity="0.22"/><stop offset="1" stop-color="#3E7BFF" stop-opacity="0"/></radialGradient><linearGradient id="name" gradientUnits="userSpaceOnUse" x1="0" x2="600.0" spreadMethod="reflect"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#E9F5C8"/><stop offset="1" stop-color="#D8FF3E"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1200 0" dur="6s" repeatCount="indefinite"/></linearGradient></defs>
+<g clip-path="url(#c)" font-family="Segoe UI, Helvetica, Arial, sans-serif"><rect width="1200" height="420" fill="#07090C"/>
+<path d="M0 70H1200M0 140H1200M0 210H1200M0 280H1200M0 350H1200M100 0V420M200 0V420M300 0V420M400 0V420M500 0V420M600 0V420M700 0V420M800 0V420M900 0V420M1000 0V420M1100 0V420" stroke="#121820"/>
+<circle class="drift" cx="216.0" cy="80" r="260" fill="url(#gy)"/>
+<circle class="drift" cx="983.9999999999999" cy="360" r="300" fill="url(#gb)" style="animation-delay:-6s"/>
+<circle class="float" cx="693" cy="137" r="2" fill="#9BA8B4" opacity=".55" style="animation-delay:-0.3s;animation-duration:7.3s"/><circle class="float" cx="222" cy="247" r="3" fill="#D8FF3E" opacity=".55" style="animation-delay:-5.5s;animation-duration:4.9s"/><circle class="float" cx="206" cy="282" r="2" fill="#D8FF3E" opacity=".55" style="animation-delay:-1.4s;animation-duration:6.2s"/><circle class="float" cx="151" cy="349" r="1.5" fill="#D8FF3E" opacity=".55" style="animation-delay:-3.8s;animation-duration:6.3s"/><circle class="float" cx="156" cy="355" r="3" fill="#3E7BFF" opacity=".55" style="animation-delay:-0.3s;animation-duration:4.9s"/><circle class="float" cx="1170" cy="128" r="2" fill="#3E7BFF" opacity=".55" style="animation-delay:-0.9s;animation-duration:4.5s"/><circle class="float" cx="661" cy="346" r="3" fill="#D8FF3E" opacity=".55" style="animation-delay:-0.6s;animation-duration:6.3s"/><circle class="float" cx="414" cy="250" r="1.5" fill="#9BA8B4" opacity=".55" style="animation-delay:-4.3s;animation-duration:6.3s"/><circle class="float" cx="451" cy="314" r="3" fill="#9BA8B4" opacity=".55" style="animation-delay:-2.6s;animation-duration:5.3s"/><circle class="float" cx="958" cy="245" r="2" fill="#D8FF3E" opacity=".55" style="animation-delay:-4.8s;animation-duration:6.8s"/><circle class="float" cx="529" cy="101" r="3" fill="#3E7BFF" opacity=".55" style="animation-delay:-3.2s;animation-duration:7.5s"/><circle class="float" cx="949" cy="207" r="3" fill="#D8FF3E" opacity=".55" style="animation-delay:-0.7s;animation-duration:5.7s"/><circle class="float" cx="730" cy="137" r="2" fill="#3E7BFF" opacity=".55" style="animation-delay:-0.2s;animation-duration:6.7s"/><circle class="float" cx="672" cy="234" r="3" fill="#3E7BFF" opacity=".55" style="animation-delay:-3.6s;animation-duration:6.3s"/><circle class="float" cx="964" cy="95" r="1.5" fill="#3E7BFF" opacity=".55" style="animation-delay:-2.8s;animation-duration:6.7s"/><circle class="float" cx="154" cy="218" r="3" fill="#9BA8B4" opacity=".55" style="animation-delay:-6.0s;animation-duration:7.3s"/><circle class="float" cx="612" cy="257" r="3" fill="#3E7BFF" opacity=".55" style="animation-delay:-0.1s;animation-duration:5.8s"/><circle class="float" cx="374" cy="372" r="1.5" fill="#3E7BFF" opacity=".55" style="animation-delay:-0.4s;animation-duration:7.1s"/><circle class="float" cx="294" cy="186" r="2" fill="#3E7BFF" opacity=".55" style="animation-delay:-5.5s;animation-duration:6.0s"/><circle class="float" cx="370" cy="289" r="2" fill="#9BA8B4" opacity=".55" style="animation-delay:-1.7s;animation-duration:4.5s"/><circle class="float" cx="911" cy="341" r="2" fill="#9BA8B4" opacity=".55" style="animation-delay:-2.5s;animation-duration:5.4s"/><circle class="float" cx="809" cy="178" r="1.5" fill="#D8FF3E" opacity=".55" style="animation-delay:-1.1s;animation-duration:4.9s"/><circle class="float" cx="507" cy="66" r="2" fill="#9BA8B4" opacity=".55" style="animation-delay:-1.1s;animation-duration:5.1s"/><circle class="float" cx="328" cy="274" r="3" fill="#3E7BFF" opacity=".55" style="animation-delay:-3.7s;animation-duration:5.3s"/><circle class="float" cx="287" cy="323" r="3" fill="#9BA8B4" opacity=".55" style="animation-delay:-4.1s;animation-duration:4.2s"/><circle class="float" cx="833" cy="263" r="2" fill="#3E7BFF" opacity=".55" style="animation-delay:-0.6s;animation-duration:6.5s"/><circle class="float" cx="157" cy="157" r="1.5" fill="#D8FF3E" opacity=".55" style="animation-delay:-2.6s;animation-duration:4.4s"/><circle class="float" cx="137" cy="112" r="1.5" fill="#9BA8B4" opacity=".55" style="animation-delay:-0.9s;animation-duration:4.4s"/><circle class="float" cx="774" cy="374" r="1.5" fill="#D8FF3E" opacity=".55" style="animation-delay:-5.2s;animation-duration:6.5s"/><circle class="float" cx="334" cy="384" r="2" fill="#3E7BFF" opacity=".55" style="animation-delay:-3.6s;animation-duration:5.9s"/><circle class="float" cx="266" cy="309" r="2" fill="#3E7BFF" opacity=".55" style="animation-delay:-2.9s;animation-duration:4.3s"/><circle class="float" cx="239" cy="235" r="3" fill="#3E7BFF" opacity=".55" style="animation-delay:-2.9s;animation-duration:6.8s"/><circle class="float" cx="1087" cy="71" r="1.5" fill="#9BA8B4" opacity=".55" style="animation-delay:-2.2s;animation-duration:6.8s"/><circle class="float" cx="85" cy="330" r="2" fill="#9BA8B4" opacity=".55" style="animation-delay:-5.2s;animation-duration:6.8s"/>
+<path class="draw" d="M0 381 L100 398 L200 388 L300 375 L400 387 L500 379 L600 399 L700 399 L800 397 L900 386 L1000 405 L1100 379 L1200 404" pathLength="1" stroke="#D8FF3E" stroke-opacity=".35" stroke-width="2"/>
+<g class="up" style="animation-delay:0.1s"><text x="600.0" y="185" font-size="86" font-weight="800" fill="url(#name)" text-anchor="middle" >Suyog Karki</text></g>
+<rect class="grow" x="420.0" y="218" width="360" height="2" fill="#D8FF3E" opacity=".8"/>
+<g class="up" style="animation-delay:0.35s"><text x="600.0" y="262" font-size="19" font-weight="600" fill="#9BA8B4" text-anchor="middle" class="role" style="animation-delay:0s" letter-spacing="12" xml:space="preserve">DATA  ·  ANALYZE  ·  INSIGHT</text><text x="600.0" y="262" font-size="19" font-weight="600" fill="#9BA8B4" text-anchor="middle" class="role alt" style="animation-delay:3s" letter-spacing="12" xml:space="preserve">MACHINE LEARNING</text><text x="600.0" y="262" font-size="19" font-weight="600" fill="#9BA8B4" text-anchor="middle" class="role alt" style="animation-delay:6s" letter-spacing="12" xml:space="preserve">COMPUTER VISION</text></g>
+<g class="up" style="animation-delay:0.5s"><rect x="392.0" y="300" width="132" height="36" rx="18" fill="#0E1319" stroke="#232C36"/><text x="458.0" y="323" font-size="14" font-weight="600" fill="#C4CFD9" text-anchor="middle" >data analysis</text></g><g class="up" style="animation-delay:0.65s"><rect x="536.0" y="300" width="158" height="36" rx="18" fill="#0E1319" stroke="#232C36"/><text x="615.0" y="323" font-size="14" font-weight="600" fill="#C4CFD9" text-anchor="middle" >machine learning</text></g><g class="up" style="animation-delay:0.8s"><rect x="706.0" y="300" width="102" height="36" rx="18" fill="#131A0D" stroke="#3E4A1E"/><text x="757.0" y="323" font-size="14" font-weight="600" fill="#D8FF3E" text-anchor="middle" >python</text></g>
+<text x="28" y="40" font-size="14" font-weight="400" fill="#5A6672" text-anchor="start" font-family="Consolas, Menlo, monospace" >suyogkarki1 / README.md</text>
+<text x="1172" y="40" font-size="14" font-weight="400" fill="#5A6672" text-anchor="end" font-family="Consolas, Menlo, monospace" >v3.0</text>
+<rect x=".5" y=".5" width="1199" height="419" rx="24" stroke="#1E252D"/></g>
 </svg>
