@@ -17,7 +17,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/learning-mobile.svg">
-    <img src="assets/learning.svg" alt="Currently learning: Object Detection — OpenCV · YOLO · OCR" width="100%"/>
+    <img src="assets/learning.svg" alt="Currently learning: LLMs — LangChain · RAG" width="100%"/>
   </picture>
 </p>
 
@@ -33,11 +33,32 @@
 <br/>
 
 <p align="center">
+  <a href="https://diabeticretinopathyy.streamlit.app/"><img src="assets/project-retinopathy.svg" alt="Diabetic Retinopathy Severity Grading" width="420"/></a>
+  <a href="https://suyogkarki1-lstm-next-word-prediction-streamlit-app-idno39.streamlit.app/"><img src="assets/project-keyboard.svg" alt="Next-Word Prediction Keyboard" width="420"/></a>
+  <a href="https://clinical-risk-prediction-diabetes-heart-disease.streamlit.app/"><img src="assets/project-clinical.svg" alt="Clinical Risk Prediction Diabetes &amp; Heart" width="420"/></a>
+  <a href="https://github.com/suyogkarki1/object_detection"><img src="assets/project-idcard.svg" alt="UAE ID Card Number Extraction Pipeline" width="420"/></a>
+  <a href="https://github.com/suyogkarki1/customer-churn-prediction"><img src="assets/project-churn.svg" alt="Customer Churn Prediction" width="420"/></a>
+  <a href="https://github.com/suyogkarki1/Rain-Prediction-"><img src="assets/project-skycast.svg" alt="SkyCast Kathmandu Rain Prediction" width="420"/></a>
+  <a href="https://github.com/suyogkarki1/Smart-Healthcare-and-Lifestyle-Prediction"><img src="assets/project-health.svg" alt="Smart Healthcare &amp; Lifestyle Prediction" width="420"/></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/education-mobile.svg">
+    <img src="assets/education.svg" alt="Education: BSIT Data Science, Kings College. Certifications from DataCamp and Udemy" width="100%"/>
+  </picture>
+</p>
+
+<br/>
+
+<p align="center">
   <a href="https://github.com/suyogkarki1"><img src="assets/btn-github.svg" alt="GitHub"/></a>&nbsp;
   <a href="https://www.linkedin.com/in/suyog-karki-8544a033a/"><img src="assets/btn-linkedin.svg" alt="LinkedIn"/></a>&nbsp;
   <a href="https://instagram.com/ssuy0_99"><img src="assets/btn-instagram.svg" alt="Instagram"/></a>&nbsp;
   <a href="mailto:suyogkarki2@gmail.com"><img src="assets/btn-mail.svg" alt="Email"/></a>&nbsp;
-  <a href="https://github.com/suyogkarki1"><img src="assets/btn-portfolio.svg" alt="Portfolio"/></a>
+  <a href="https://www.suyogkarki1.com.np"><img src="assets/btn-portfolio.svg" alt="Portfolio"/></a>
 </p>
 
 <br/>

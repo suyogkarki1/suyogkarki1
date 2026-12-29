@@ -14,7 +14,7 @@
 <g clip-path="url(#c)" font-family="Segoe UI, Helvetica, Arial, sans-serif"><rect width="600" height="130" fill="#07090C"/>
 <rect class="sweep" x="-400" width="400" height="130" fill="url(#sw)"/>
 <circle class="pulse" cx="40" cy="65.0" r="5" fill="#D8FF3E"/>
-<g class="up" style="animation-delay:0.1s"><text x="70" y="40" font-size="12" font-weight="700" fill="#6F7A85" text-anchor="start" letter-spacing="6">ALWAYS LEARNING</text><text x="70" y="74" font-size="24" font-weight="700" fill="#F2F5F7" text-anchor="start" >Object Detection</text><text x="70" y="106" font-size="20" font-weight="600" fill="#C4CFD9" text-anchor="start" >OpenCV · YOLO · OCR</text></g>
+<g class="up" style="animation-delay:0.1s"><text x="70" y="40" font-size="12" font-weight="700" fill="#6F7A85" text-anchor="start" letter-spacing="6">ALWAYS LEARNING</text><text x="70" y="74" font-size="24" font-weight="700" fill="#F2F5F7" text-anchor="start" >LLMs</text><text x="70" y="106" font-size="20" font-weight="600" fill="#C4CFD9" text-anchor="start" >LangChain · RAG</text></g>
 <g class="lock" stroke="#D8FF3E" stroke-width="2"><path d="M490 56v-16h16M554 40h16v16M570 86v16h-16M506 102h-16v-16"/>
 <circle class="pulse" cx="530" cy="71" r="6" fill="#D8FF3E"/></g>
 
