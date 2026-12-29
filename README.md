@@ -79,10 +79,6 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=suyogkarki1&hide_border=true&background=07090C&ring=D8FF3E&fire=D8FF3E&currStreakLabel=D8FF3E&sideLabels=C4CFD9&currStreakNum=F2F5F7&sideNums=F2F5F7&dates=6F7A85" alt="GitHub streak" width="420"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=suyogkarki1&bg_color=07090C&color=C4CFD9&line=D8FF3E&point=F2F5F7&area=true&area_color=D8FF3E&hide_border=true" alt="Contribution graph" width="100%"/>
-</p>
-
 <br/>
 
 <div align="center">
