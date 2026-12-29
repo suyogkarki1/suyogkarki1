@@ -14,7 +14,7 @@
 <g clip-path="url(#c)" font-family="Segoe UI, Helvetica, Arial, sans-serif"><rect width="1200" height="110" fill="#07090C"/>
 <rect class="sweep" x="-400" width="400" height="110" fill="url(#sw)"/>
 <circle class="pulse" cx="40" cy="55.0" r="5" fill="#D8FF3E"/>
-<g class="up" style="animation-delay:0.1s"><text x="70" y="40" font-size="12" font-weight="700" fill="#6F7A85" text-anchor="start" letter-spacing="6">ALWAYS LEARNING</text><text x="70" y="76" font-size="21" font-weight="700" fill="#F2F5F7" text-anchor="start" >LLMs — LangChain · RAG</text></g>
+<g class="up" style="animation-delay:0.1s"><text x="70" y="40" font-size="12" font-weight="700" fill="#6F7A85" text-anchor="start" letter-spacing="6">ALWAYS LEARNING</text><text x="70" y="76" font-size="21" font-weight="700" fill="#F2F5F7" text-anchor="start" >Fine-tuning · AI Agents</text></g>
 <g class="lock" stroke="#D8FF3E" stroke-width="2"><path d="M950 40v-16h16M1014 24h16v16M1030 70v16h-16M966 86h-16v-16"/>
 <circle class="pulse" cx="990" cy="55" r="6" fill="#D8FF3E"/></g>
 <text x="1160" y="61" font-size="14" font-weight="400" fill="#D8FF3E" text-anchor="end" font-family="Consolas, Menlo, monospace" class="pulse">in progress…</text>
